@@ -1,0 +1,40 @@
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.carousel__slide {
+  width: 100%;
+}
+.carousel__slide img {
+  width: 100%;
+  height: 400px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.carousel__btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+.carousel__btn--prev {
+  left: 12px;
+}
+.carousel__btn--next {
+  right: 12px;
+}
+.carousel__btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}/*# sourceMappingURL=app.css.map */
